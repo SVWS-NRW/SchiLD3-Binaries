@@ -13,6 +13,7 @@
 - Beim Gruppenprozess "Fächer>>Fächer zuweisen (tabellarisch)" kam es zu einer Fehlermeldung, die Ursache wurde behoben.
 - Reportausgabe: Die Datenquelle "SchuelerLeistungen" reagiert nun auch auf die Einstellung "NurFaecherMitAufsZeugnisFlag". In der Datenquelle "Leistungsuebersicht" steht nun auch das Datenfeld "AufZeugnis" zur Verfügung.
 - Reportausgabe: In der Datenquelle "Schueler" lieferte das Datenfeld "Organisationsform" keinen Wert, nun korrigiert.
+- REportausgabe: In der Datenquelle "KursUebersicht" werden jetzt auch Kurse ohne Jahrgangsangabe oder solche mit mehreren Jahrgängen berücksichtigt.
 - Bei der Neueingabe von Vermerken kam es unter bestimmten Bedingungen zu einer Fehlermeldung. Die Ursache wurde korrigiert. 
 
 ## Version 3.6.0
